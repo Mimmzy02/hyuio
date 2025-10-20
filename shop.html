@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMart - Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">⚡ TechMart</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="staff.html">Our Staff</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 Cart <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero shop-hero">
+        <h1>Shop the Latest Tech</h1>
+        <p>Browse top electronics, gadgets, and accessories.</p>
+    </section>
+
+    <!-- Categories -->
+    <div class="container">
+        <h2 class="section-title">🏷️ Shop by Category</h2>
+        <div class="categories">
+            <div class="category-card" onclick="filterProducts('phones')">
+                <img src="images/iphone-15.jpg" alt="Phones">
+                <div class="category-name">Smartphones</div>
+            </div>
+            <div class="category-card" onclick="filterProducts('laptops')">
+                <img src="images/laptop.jpg" alt="Laptops">
+                <div class="category-name">Laptops</div>
+            </div>
+            <div class="category-card" onclick="filterProducts('headphones')">
+                <img src="images/headphones1.jpg" alt="Headphones">
+                <div class="category-name">Headphones</div>
+            </div>
+            <div class="category-card" onclick="filterProducts('accessories')">
+                <img src="images/wireless-mouse.jpg" alt="Accessories">
+                <div class="category-name">Accessories</div>
+            </div>
+            <div class="category-card" onclick="filterProducts('all')">
+                <img src="images/wireless-mouse.jpg" alt="All Products">
+                <div class="category-name">All Products</div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <h2 class="section-title">🔥 Featured Products</h2>
+        <div class="products-grid" id="productsGrid"></div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-cart" onclick="toggleCart()">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 TechMart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
